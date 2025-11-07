@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stay Focused</title>
+    <style>
+        
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            height: 100vh;
+            background-color: #111827;
+            color: #f3f4f6; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .popup-card {
+            background-color: #1f2937; 
+            border-radius: 0.75rem;
+            padding: 3rem 2rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.08);
+            border: 1px solid #374151; 
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .popup-card h1 {
+            color: #9ca3af;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .popup-card p {
+            font-size: 3.75rem; 
+            font-weight: 900;
+            letter-spacing: -0.025em;
+            text-transform: uppercase;
+            
+            background: linear-gradient(to right, #e5e7eb, #9ca3af);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        @media (max-width: 640px) {
+            .popup-card {
+                padding: 2.5rem 1.5rem;
+            }
+            .popup-card h1 {
+                font-size: 1.25rem; 
+            }
+            .popup-card p {
+                font-size: 2.5rem; 
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="popup-card">
+        <h1>Don't waste your time.</h1>
+        <p>Stay hard.</p>
+    </div>
+
+</body>
+</html>
